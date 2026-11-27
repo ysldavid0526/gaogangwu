@@ -171,7 +171,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:900;line-height:1.28;letter-spa
 .hero-dots button{width:8px;height:8px;border-radius:50%;background:rgba(26,21,18,.28);transition:.3s var(--ease);padding:0;cursor:pointer;border:none}
 .hero-dots button.on{background:var(--red);width:22px;border-radius:5px}
 /* full-bleed hero banner (product photo + overlaid copy) */
-.hero2{position:relative;background:#e9ead9 center/cover no-repeat;min-height:min(70vh,660px);display:flex;align-items:center;border-bottom:1px solid var(--line);overflow:hidden}
+.hero2{position:relative;background:#e8ead9 left bottom/contain no-repeat;min-height:min(58vh,560px);display:flex;align-items:center;border-bottom:1px solid var(--line);overflow:hidden}
 .hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(236,237,222,0) 40%,rgba(246,247,239,.72) 76%);pointer-events:none}
 .hero2 .container{position:relative;z-index:1;width:100%}
 .hero2-img{display:none}
@@ -200,14 +200,15 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:900;line-height:1.28;letter-spa
 }
 
 /* ---------- FACT BAND（取代 emoji 信任列）---------- */
-.factband{background:var(--ink);color:#EFE6D2}
+.factband{background:#fff;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .factband .container{display:grid;grid-template-columns:repeat(4,1fr)}
-.factband .fb{padding:30px 24px;border-right:1px solid rgba(255,255,255,.1)}
+.factband .fb{padding:28px 24px;border-right:1px solid var(--line-2)}
 .factband .fb:last-child{border-right:none}
-.factband .fb b{font-family:var(--serif);font-size:19px;color:#fff;display:block}
-.factband .fb span{font-size:13.5px;color:#B6A98F;margin-top:3px;display:block}
+.factband .fb b{font-family:var(--serif);font-size:18px;color:var(--ink);display:block}
+.factband .fb b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--jade);margin-right:9px;vertical-align:middle}
+.factband .fb span{font-size:13.5px;color:var(--ink-3);margin-top:4px;display:block;padding-left:16px}
 @media(max-width:760px){.factband .container{grid-template-columns:repeat(2,1fr)}
-  .factband .fb{border-bottom:1px solid rgba(255,255,255,.1)}
+  .factband .fb{border-bottom:1px solid var(--line-2)}
   .factband .fb:nth-child(2n){border-right:none}}
 
 /* ---------- product grid / cards（平、以照片為主）---------- */
@@ -243,6 +244,8 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:900;line-height:1.28;letter-spa
 .split.rev .split-media{order:2}
 .split-media{position:relative}
 .split-media img{width:100%;border-radius:4px;border:1px solid var(--line);background:#fff}
+.split-media.plain img{border:none;background:transparent;border-radius:0}
+.split-media.plain .vtag{display:none}
 .split-media .vtag{position:absolute;top:20px;left:-10px;background:var(--ink);color:#fff;
   writing-mode:vertical-rl;font-family:var(--serif);font-weight:900;letter-spacing:.2em;font-size:16px;padding:14px 8px}
 @media(max-width:860px){.split{grid-template-columns:1fr;gap:30px}.split.rev .split-media{order:0}
