@@ -1,0 +1,8 @@
+docs/
+CLAUDE.md
+README.md
+assets/raw/
+assets/products/
+.DS_Store
+.claude/
+*.log

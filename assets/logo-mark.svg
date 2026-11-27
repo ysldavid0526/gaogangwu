@@ -1,0 +1,9 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高岡屋海苔">
+  <rect width="120" height="120" rx="24" fill="#D81F34"/>
+  <rect x="14" y="12" width="74" height="96" rx="8" fill="none" stroke="#141414" stroke-width="7"/>
+  <rect x="92" y="34" width="18" height="52" rx="4" fill="#1C9D6E"/>
+  <!-- stylized nori swirl -->
+  <path d="M38 86 C30 72 38 52 54 52 C68 52 72 66 62 70 C55 73 50 66 55 61"
+        fill="none" stroke="#141414" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="40" cy="40" r="6" fill="#141414"/>
+</svg>

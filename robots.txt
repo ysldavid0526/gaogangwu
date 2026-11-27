@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+
+# AI / GEO crawlers 歡迎索引品牌與商品資訊
+User-agent: GPTBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.gaogangwu.com/sitemap.xml
