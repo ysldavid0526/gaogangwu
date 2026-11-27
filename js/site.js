@@ -72,6 +72,7 @@ GK.renderChrome = function () {
     '<div class="nav-menu" id="navMenu">' + navLinks + '</div>' +
     '<div class="nav-actions">' +
       '<div class="lang-switch" id="langSwitch"></div>' +
+      '<a class="member-btn" id="memberBtn" href="account.html"></a>' +
       '<a class="cart-btn" href="cart.html" aria-label="' + t("cart.btn") + '">' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.5 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 2-1.6L23 7H6"/></svg>' +
         '<span class="lbl">' + t("cart.btn") + '</span>' +
@@ -126,7 +127,16 @@ GK.renderChrome = function () {
     menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { ham.classList.remove("open"); menu.classList.remove("open"); }); });
   }
   GK.buildLangSwitch && GK.buildLangSwitch();
+  GK.updateMemberBtn();
   GK.updateCartBadge();
+};
+
+GK.updateMemberBtn = function () {
+  var el = document.getElementById("memberBtn"); if (!el) return;
+  var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>';
+  var u = (GK.auth && GK.auth.current) ? GK.auth.current() : null;
+  if (u) { el.innerHTML = icon + '<span class="lbl">' + (u.name || GK.t("nav.account")) + '</span>'; el.classList.add("on"); }
+  else { el.innerHTML = icon + '<span class="lbl">' + GK.t("auth.login") + '</span>'; el.classList.remove("on"); }
 };
 
 GK.updateCartBadge = function () {
@@ -153,3 +163,4 @@ document.addEventListener("DOMContentLoaded", function () {
   GK.initReveal();
 });
 document.addEventListener("gk:cart", GK.updateCartBadge);
+document.addEventListener("gk:auth", function () { GK.updateMemberBtn && GK.updateMemberBtn(); });

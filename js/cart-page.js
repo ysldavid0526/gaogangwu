@@ -72,9 +72,32 @@ GK.renderCartPage = function () {
   root.querySelectorAll("[data-remove]").forEach(function (b) {
     b.addEventListener("click", function () { GK.cart.remove(b.getAttribute("data-remove")); GK.renderCartPage(); GK.toast(GK.t("toast.removed")); });
   });
+  function placeOrder(email) {
+    var its = GK.cart.get().map(function (i) {
+      var p = GK.getProduct(i.id) || {};
+      return { id: i.id, qty: i.qty, price: p.price || 0 };
+    });
+    var sub2 = GK.cart.subtotal();
+    var ship2 = sub2 >= GK.SITE.freeShipOver ? 0 : GK.SITE.shippingFee;
+    var order = { id: GK.auth.newOrderId(), date: Date.now(), items: its, total: sub2 + ship2 };
+    if (email) GK.auth.addOrder(email, order);
+    GK.cart.clear();
+    return order;
+  }
+
   document.getElementById("checkoutBtn").addEventListener("click", function () {
-    GK.toast(GK.t("cart.checkoutToast"));
-    setTimeout(function () { alert(GK.t("cart.checkoutAlert")); }, 300);
+    var user = GK.auth && GK.auth.current ? GK.auth.current() : null;
+    if (user) {
+      placeOrder(user.email);
+      GK.toast(GK.t("account.placed"));
+      setTimeout(function () { location.href = "account.html"; }, 800);
+    } else if (confirm(GK.t("cart.loginPrompt"))) {
+      location.href = "account.html?next=checkout";
+    } else {
+      placeOrder(null);
+      GK.toast(GK.t("account.placed"));
+      setTimeout(function () { location.href = "products.html"; }, 800);
+    }
   });
 };
 

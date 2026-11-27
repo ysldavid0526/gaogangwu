@@ -423,3 +423,38 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:900;line-height:1.28;letter-spa
 .tac{text-align:center}
 .badge-vegan{display:inline-flex;align-items:center;gap:7px;color:var(--jade);font-weight:700;font-size:13.5px;letter-spacing:.04em}
 .badge-vegan::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--jade)}
+
+/* ---------- member / account ---------- */
+.member-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:3px;border:1px solid var(--line);background:var(--paper);color:var(--ink-2);font-weight:700;font-size:13.5px;transition:.2s;max-width:150px}
+.member-btn:hover{border-color:var(--ink);color:var(--ink)}
+.member-btn.on{border-color:var(--jade);color:var(--jade)}
+.member-btn svg{width:17px;height:17px;flex-shrink:0}
+.member-btn .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:560px){.member-btn{padding:9px}.member-btn .lbl{display:none}}
+
+.auth-wrap{max-width:440px;margin:0 auto}
+.auth-tabs{display:flex;gap:4px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.auth-tab{flex:1;padding:13px;font-weight:700;font-size:15.5px;color:var(--ink-3);border-bottom:2px solid transparent;margin-bottom:-1px;background:none;cursor:pointer}
+.auth-tab.on{color:var(--red);border-bottom-color:var(--red)}
+.auth-form .field{margin-bottom:14px}
+.auth-switch{text-align:center;margin-top:16px;color:var(--ink-2);font-size:14px;cursor:pointer}
+.auth-switch:hover{color:var(--red)}
+.auth-err{color:var(--red);font-size:13.5px;margin-top:12px;text-align:center;min-height:1.1em}
+.demo-note{font-size:12.5px;color:var(--ink-3);background:#F7F6F1;border:1px solid var(--line-2);border-radius:6px;padding:11px 14px;margin-top:20px;line-height:1.7}
+
+.account-grid{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
+.account-side{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:28px;text-align:center;position:sticky;top:92px}
+.account-avatar{width:72px;height:72px;border-radius:50%;background:var(--red);color:#fff;font-family:var(--serif);font-weight:900;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.account-hello span{font-size:13px;color:var(--ink-3);display:block}
+.account-hello b{font-family:var(--serif);font-size:19px}
+.account-email{font-size:13px;color:var(--ink-3);margin-top:4px;word-break:break-all}
+.acc-head{margin-bottom:16px}.acc-head h3{font-size:20px}
+.orders-list{display:flex;flex-direction:column;gap:14px}
+.order-card{border:1px solid var(--line);border-radius:4px;padding:18px}
+.order-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.order-top b{font-family:var(--serif);font-size:15px}
+.order-status{font-size:12px;font-weight:700;color:var(--gold);background:rgba(193,154,70,.14);padding:3px 11px;border-radius:999px;white-space:nowrap}
+.order-meta{font-size:13px;color:var(--ink-3);margin-top:5px}
+.order-items{font-size:14px;color:var(--ink-2);margin-top:9px;line-height:1.6}
+.order-total{margin-top:9px;font-size:14px;color:var(--ink-2)}.order-total b{font-family:var(--serif);color:var(--red);font-size:18px}
+@media(max-width:760px){.account-grid{grid-template-columns:1fr}.account-side{position:static}}
