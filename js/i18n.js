@@ -1095,3 +1095,104 @@ GK.I18N["es"]={
   "prod.songlu-gift.name":"Set de regalo de nori de trufa tostado a la piedra, 12 piezas","prod.songlu-gift.short":"La trufa se une al nori sabroso, con un intenso aroma a hongos.","prod.songlu-gift.desc":"El sabor a trufa se une al nori sabroso con un intenso aroma a hongos. Ligero y crujiente — disfrútalo solo, con arroz o en las comidas. Set de regalo con asa, elegante para regalar.","prod.songlu-gift.usage":"Una opción refinada para regalos de calidad y presentes corporativos.","prod.songlu-gift.spec":"54g (4.5g×12 piezas)","prod.songlu-gift.shelf":"10 meses","prod.songlu-gift.box":"6 cajas/caja",
   "prod.hanshi-gift.name":"Set de regalo de nori tostado a la piedra al estilo coreano, 12 piezas","prod.hanshi-gift.short":"La sal realza el aroma del aceite de sésamo, crujiente y delicioso.","prod.hanshi-gift.desc":"La sal realza el aroma del aceite de sésamo y el sabor natural del nori; su textura crujiente es ideal para las comidas diarias y para compartir. Set de regalo con asa para visitas y regalos festivos.","prod.hanshi-gift.usage":"Un set de regalo con asa para regalos festivos y visitas.","prod.hanshi-gift.spec":"54g (4.5g×12 piezas)","prod.hanshi-gift.shelf":"10 meses","prod.hanshi-gift.box":"6 cajas/caja"
 };
+
+/* ===== 會員介面翻譯：日/韓/印尼/越/法/德/西 ===== */
+(function () {
+  var M = {
+    "ja": {
+      "nav.account":"アカウント","auth.login":"ログイン","auth.pw":"パスワード","auth.pwConfirm":"パスワード（確認）","auth.pwHint":"6文字以上",
+      "account.headKicker":"アカウント","account.headTitle":"マイ高岡屋","account.headText":"ログインして注文履歴の確認やプロフィール管理ができます。",
+      "account.loginTab":"ログイン","account.registerTab":"新規登録","account.loginBtn":"ログイン","account.registerBtn":"アカウント作成",
+      "account.toRegister":"アカウントをお持ちでない方はこちら","account.toLogin":"すでにアカウントをお持ちの方はログイン",
+      "account.welcome":"おかえりなさい","account.profile":"プロフィール","account.logout":"ログアウト","account.save":"保存","account.saved":"保存しました","account.loggedOut":"ログアウトしました",
+      "account.ordersTitle":"注文履歴","account.noOrders":"まだ注文がありません。ぜひお買い物を。","account.goShop":"買い物をはじめる",
+      "account.orderTotal":"金額","account.statusPending":"処理中","account.itemsCount":"{n} 点",
+      "account.demoNote":"※ これは会員システムのフロントエンド試作です。アカウントと注文はブラウザ内にのみ保存されます。正式公開時にはバックエンド（安全な認証・パスワード暗号化・注文保存・オンライン決済）に接続します。",
+      "account.loginOk":"ログインしました","account.registerOk":"登録してログインしました","account.placed":"ご注文を受け付けました",
+      "account.err.empty":"すべての項目を入力してください","account.err.email":"メールアドレスの形式が正しくありません","account.err.pwshort":"パスワードは6文字以上にしてください","account.err.exists":"このメールアドレスは登録済みです","account.err.nouser":"アカウントが見つかりません","account.err.badpw":"パスワードが違います","account.err.pwmismatch":"パスワードが一致しません",
+      "cart.loginPrompt":"ログインすると注文履歴を保存できます。先にログイン／登録しますか？\n（「キャンセル」でゲストとして購入）"
+    },
+    "ko": {
+      "nav.account":"계정","auth.login":"로그인","auth.pw":"비밀번호","auth.pwConfirm":"비밀번호 확인","auth.pwHint":"6자 이상",
+      "account.headKicker":"계정","account.headTitle":"마이 다카오카야","account.headText":"로그인하여 주문 내역을 확인하고 프로필을 관리하세요.",
+      "account.loginTab":"로그인","account.registerTab":"회원가입","account.loginBtn":"로그인","account.registerBtn":"계정 만들기",
+      "account.toRegister":"아직 계정이 없으신가요? 가입하기","account.toLogin":"이미 계정이 있으신가요? 로그인",
+      "account.welcome":"다시 오신 것을 환영합니다","account.profile":"프로필","account.logout":"로그아웃","account.save":"저장","account.saved":"저장되었습니다","account.loggedOut":"로그아웃되었습니다",
+      "account.ordersTitle":"내 주문","account.noOrders":"아직 주문이 없습니다. 둘러보세요.","account.goShop":"쇼핑 시작하기",
+      "account.orderTotal":"금액","account.statusPending":"처리 중","account.itemsCount":"{n}개",
+      "account.demoNote":"※ 이것은 회원 시스템의 프런트엔드 시제품으로, 계정과 주문은 브라우저에만 저장됩니다. 정식 운영 시 백엔드(보안 인증, 비밀번호 암호화, 주문 저장, 온라인 결제)에 연결됩니다.",
+      "account.loginOk":"로그인되었습니다","account.registerOk":"가입 후 로그인되었습니다","account.placed":"주문이 접수되었습니다",
+      "account.err.empty":"모든 항목을 입력해 주세요","account.err.email":"이메일 형식이 올바르지 않습니다","account.err.pwshort":"비밀번호는 6자 이상이어야 합니다","account.err.exists":"이미 가입된 이메일입니다","account.err.nouser":"계정을 찾을 수 없습니다","account.err.badpw":"비밀번호가 올바르지 않습니다","account.err.pwmismatch":"비밀번호가 일치하지 않습니다",
+      "cart.loginPrompt":"로그인하면 주문 내역을 저장할 수 있습니다. 먼저 로그인/가입하시겠어요?\n(취소를 누르면 비회원으로 결제)"
+    },
+    "id": {
+      "nav.account":"Akun","auth.login":"Masuk","auth.pw":"Kata sandi","auth.pwConfirm":"Konfirmasi kata sandi","auth.pwHint":"Minimal 6 karakter",
+      "account.headKicker":"Akun","account.headTitle":"Takaokaya Saya","account.headText":"Masuk untuk melihat pesanan dan mengelola profil Anda.",
+      "account.loginTab":"Masuk","account.registerTab":"Daftar","account.loginBtn":"Masuk","account.registerBtn":"Buat akun",
+      "account.toRegister":"Belum punya akun? Daftar","account.toLogin":"Sudah punya akun? Masuk",
+      "account.welcome":"Selamat datang kembali","account.profile":"Profil","account.logout":"Keluar","account.save":"Simpan","account.saved":"Tersimpan","account.loggedOut":"Telah keluar",
+      "account.ordersTitle":"Pesanan Saya","account.noOrders":"Belum ada pesanan — ayo jelajahi.","account.goShop":"Mulai belanja",
+      "account.orderTotal":"Total","account.statusPending":"Diproses","account.itemsCount":"{n} item",
+      "account.demoNote":"Catatan: ini adalah prototipe front-end sistem keanggotaan; akun dan pesanan hanya disimpan di browser Anda. Situs resmi akan terhubung ke backend untuk autentikasi aman, enkripsi kata sandi, penyimpanan pesanan, dan pembayaran online.",
+      "account.loginOk":"Berhasil masuk","account.registerOk":"Terdaftar dan masuk","account.placed":"Pesanan dibuat",
+      "account.err.empty":"Harap isi semua kolom","account.err.email":"Format email tidak valid","account.err.pwshort":"Kata sandi minimal 6 karakter","account.err.exists":"Email ini sudah terdaftar","account.err.nouser":"Akun tidak ditemukan","account.err.badpw":"Kata sandi salah","account.err.pwmismatch":"Kata sandi tidak cocok",
+      "cart.loginPrompt":"Masuk untuk menyimpan riwayat pesanan. Masuk / daftar dulu?\n(Tekan Batal untuk checkout sebagai tamu)"
+    },
+    "vi": {
+      "nav.account":"Tài khoản","auth.login":"Đăng nhập","auth.pw":"Mật khẩu","auth.pwConfirm":"Xác nhận mật khẩu","auth.pwHint":"Tối thiểu 6 ký tự",
+      "account.headKicker":"Tài khoản","account.headTitle":"Takaokaya của tôi","account.headText":"Đăng nhập để xem đơn hàng và quản lý hồ sơ của bạn.",
+      "account.loginTab":"Đăng nhập","account.registerTab":"Đăng ký","account.loginBtn":"Đăng nhập","account.registerBtn":"Tạo tài khoản",
+      "account.toRegister":"Chưa có tài khoản? Đăng ký","account.toLogin":"Đã có tài khoản? Đăng nhập",
+      "account.welcome":"Chào mừng trở lại","account.profile":"Hồ sơ","account.logout":"Đăng xuất","account.save":"Lưu","account.saved":"Đã lưu","account.loggedOut":"Đã đăng xuất",
+      "account.ordersTitle":"Đơn hàng của tôi","account.noOrders":"Chưa có đơn hàng — hãy khám phá nhé.","account.goShop":"Bắt đầu mua sắm",
+      "account.orderTotal":"Tổng tiền","account.statusPending":"Đang xử lý","account.itemsCount":"{n} sản phẩm",
+      "account.demoNote":"Lưu ý: đây là bản mẫu giao diện của hệ thống thành viên; tài khoản và đơn hàng chỉ lưu trong trình duyệt của bạn. Trang chính thức sẽ kết nối backend để xác thực an toàn, mã hóa mật khẩu, lưu đơn hàng và thanh toán trực tuyến.",
+      "account.loginOk":"Đã đăng nhập","account.registerOk":"Đã đăng ký và đăng nhập","account.placed":"Đã đặt hàng",
+      "account.err.empty":"Vui lòng điền tất cả các trường","account.err.email":"Định dạng email không hợp lệ","account.err.pwshort":"Mật khẩu phải có ít nhất 6 ký tự","account.err.exists":"Email này đã được đăng ký","account.err.nouser":"Không tìm thấy tài khoản","account.err.badpw":"Mật khẩu không đúng","account.err.pwmismatch":"Mật khẩu không khớp",
+      "cart.loginPrompt":"Đăng nhập để lưu lịch sử đơn hàng. Đăng nhập / đăng ký trước chứ?\n(Nhấn Hủy để thanh toán với tư cách khách)"
+    },
+    "fr": {
+      "nav.account":"Compte","auth.login":"Connexion","auth.pw":"Mot de passe","auth.pwConfirm":"Confirmer le mot de passe","auth.pwHint":"Au moins 6 caractères",
+      "account.headKicker":"Compte","account.headTitle":"Mon Takaokaya","account.headText":"Connectez-vous pour voir vos commandes et gérer votre profil.",
+      "account.loginTab":"Connexion","account.registerTab":"Inscription","account.loginBtn":"Se connecter","account.registerBtn":"Créer un compte",
+      "account.toRegister":"Pas encore de compte ? Inscrivez-vous","account.toLogin":"Vous avez déjà un compte ? Connectez-vous",
+      "account.welcome":"Bon retour","account.profile":"Profil","account.logout":"Déconnexion","account.save":"Enregistrer","account.saved":"Enregistré","account.loggedOut":"Déconnecté",
+      "account.ordersTitle":"Mes commandes","account.noOrders":"Aucune commande pour le moment — explorez.","account.goShop":"Commencer vos achats",
+      "account.orderTotal":"Total","account.statusPending":"En cours de traitement","account.itemsCount":"{n} articles",
+      "account.demoNote":"Remarque : ceci est un prototype front-end du système de membres ; les comptes et commandes sont stockés uniquement dans votre navigateur. Le site officiel se connectera à un backend pour l'authentification sécurisée, le chiffrement des mots de passe, l'enregistrement des commandes et le paiement en ligne.",
+      "account.loginOk":"Connecté","account.registerOk":"Inscrit et connecté","account.placed":"Commande passée",
+      "account.err.empty":"Veuillez remplir tous les champs","account.err.email":"Format d'e-mail invalide","account.err.pwshort":"Le mot de passe doit comporter au moins 6 caractères","account.err.exists":"Cet e-mail est déjà enregistré","account.err.nouser":"Compte introuvable","account.err.badpw":"Mot de passe incorrect","account.err.pwmismatch":"Les mots de passe ne correspondent pas",
+      "cart.loginPrompt":"Connectez-vous pour enregistrer votre historique de commandes. Se connecter / s'inscrire d'abord ?\n(Appuyez sur Annuler pour commander en tant qu'invité)"
+    },
+    "de": {
+      "nav.account":"Konto","auth.login":"Anmelden","auth.pw":"Passwort","auth.pwConfirm":"Passwort bestätigen","auth.pwHint":"Mindestens 6 Zeichen",
+      "account.headKicker":"Konto","account.headTitle":"Mein Takaokaya","account.headText":"Melden Sie sich an, um Ihre Bestellungen zu sehen und Ihr Profil zu verwalten.",
+      "account.loginTab":"Anmelden","account.registerTab":"Registrieren","account.loginBtn":"Anmelden","account.registerBtn":"Konto erstellen",
+      "account.toRegister":"Noch kein Konto? Registrieren","account.toLogin":"Schon ein Konto? Anmelden",
+      "account.welcome":"Willkommen zurück","account.profile":"Profil","account.logout":"Abmelden","account.save":"Speichern","account.saved":"Gespeichert","account.loggedOut":"Abgemeldet",
+      "account.ordersTitle":"Meine Bestellungen","account.noOrders":"Noch keine Bestellungen – schauen Sie sich um.","account.goShop":"Zum Shop",
+      "account.orderTotal":"Gesamt","account.statusPending":"In Bearbeitung","account.itemsCount":"{n} Artikel",
+      "account.demoNote":"Hinweis: Dies ist ein Frontend-Prototyp des Mitgliedersystems; Konten und Bestellungen werden nur in Ihrem Browser gespeichert. Die offizielle Website wird an ein Backend für sichere Authentifizierung, Passwortverschlüsselung, Bestellspeicherung und Online-Zahlung angebunden.",
+      "account.loginOk":"Angemeldet","account.registerOk":"Registriert und angemeldet","account.placed":"Bestellung aufgegeben",
+      "account.err.empty":"Bitte füllen Sie alle Felder aus","account.err.email":"Ungültiges E-Mail-Format","account.err.pwshort":"Das Passwort muss mindestens 6 Zeichen lang sein","account.err.exists":"Diese E-Mail ist bereits registriert","account.err.nouser":"Konto nicht gefunden","account.err.badpw":"Falsches Passwort","account.err.pwmismatch":"Passwörter stimmen nicht überein",
+      "cart.loginPrompt":"Melden Sie sich an, um Ihren Bestellverlauf zu speichern. Zuerst anmelden / registrieren?\n(Abbrechen für Gast-Bestellung)"
+    },
+    "es": {
+      "nav.account":"Cuenta","auth.login":"Iniciar sesión","auth.pw":"Contraseña","auth.pwConfirm":"Confirmar contraseña","auth.pwHint":"Al menos 6 caracteres",
+      "account.headKicker":"Cuenta","account.headTitle":"Mi Takaokaya","account.headText":"Inicia sesión para ver tus pedidos y gestionar tu perfil.",
+      "account.loginTab":"Iniciar sesión","account.registerTab":"Registrarse","account.loginBtn":"Iniciar sesión","account.registerBtn":"Crear cuenta",
+      "account.toRegister":"¿Aún no tienes cuenta? Regístrate","account.toLogin":"¿Ya tienes cuenta? Inicia sesión",
+      "account.welcome":"Bienvenido de nuevo","account.profile":"Perfil","account.logout":"Cerrar sesión","account.save":"Guardar","account.saved":"Guardado","account.loggedOut":"Sesión cerrada",
+      "account.ordersTitle":"Mis pedidos","account.noOrders":"Aún no hay pedidos — explora.","account.goShop":"Empezar a comprar",
+      "account.orderTotal":"Total","account.statusPending":"En proceso","account.itemsCount":"{n} artículos",
+      "account.demoNote":"Nota: este es un prototipo de front-end del sistema de socios; las cuentas y los pedidos se guardan solo en tu navegador. El sitio oficial se conectará a un backend para autenticación segura, cifrado de contraseñas, almacenamiento de pedidos y pago en línea.",
+      "account.loginOk":"Sesión iniciada","account.registerOk":"Registrado y con sesión iniciada","account.placed":"Pedido realizado",
+      "account.err.empty":"Por favor, rellena todos los campos","account.err.email":"Formato de correo no válido","account.err.pwshort":"La contraseña debe tener al menos 6 caracteres","account.err.exists":"Este correo ya está registrado","account.err.nouser":"Cuenta no encontrada","account.err.badpw":"Contraseña incorrecta","account.err.pwmismatch":"Las contraseñas no coinciden",
+      "cart.loginPrompt":"Inicia sesión para guardar tu historial de pedidos. ¿Iniciar sesión / registrarte primero?\n(Pulsa Cancelar para comprar como invitado)"
+    }
+  };
+  Object.keys(M).forEach(function (l) {
+    GK.I18N[l] = GK.I18N[l] || {};
+    var o = M[l]; for (var k in o) { GK.I18N[l][k] = o[k]; }
+  });
+})();
