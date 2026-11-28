@@ -171,19 +171,18 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:900;line-height:1.28;letter-spa
 .hero-dots button{width:8px;height:8px;border-radius:50%;background:rgba(26,21,18,.28);transition:.3s var(--ease);padding:0;cursor:pointer;border:none}
 .hero-dots button.on{background:var(--red);width:22px;border-radius:5px}
 /* full-bleed hero banner (product photo + overlaid copy) */
-.hero2{position:relative;background:#e8ead9 left bottom/contain no-repeat;min-height:min(58vh,560px);display:flex;align-items:center;border-bottom:1px solid var(--line);overflow:hidden}
-.hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(236,237,222,0) 40%,rgba(246,247,239,.72) 76%);pointer-events:none}
-.hero2 .container{position:relative;z-index:1;width:100%}
-.hero2-img{display:none}
-.hero2-copy{margin-left:auto;max-width:450px}
-.hero2-copy .hero-h1{font-size:clamp(34px,4.6vw,56px)}
-.hero2-copy .hero-sub{font-size:17px;max-width:430px;margin:20px 0 28px}
+.hero2{background:#e8ead9;border-bottom:1px solid var(--line);overflow:hidden}
+.hero2 .container{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:stretch;min-height:min(56vh,500px)}
+.hero2-media{display:flex;align-items:flex-end;justify-content:center;min-width:0}
+.hero2-media img{width:100%;max-height:500px;object-fit:contain;object-position:center bottom}
+.hero2-copy{align-self:center;max-width:460px;padding:24px 0}
+.hero2-copy .hero-h1{font-size:clamp(34px,4.4vw,54px)}
+.hero2-copy .hero-sub{font-size:17px;margin:20px 0 28px}
 @media(max-width:860px){
-  .hero2{min-height:0;display:block;background-image:none!important;background:#fff}
-  .hero2-img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
-  .hero2::after{display:none}
-  .hero2-copy{max-width:none;margin:0;padding:26px 0 6px}
-  .hero2-copy .hero-sub{max-width:none}
+  .hero2 .container{grid-template-columns:1fr;min-height:0;gap:0}
+  .hero2-media{align-items:stretch}
+  .hero2-media img{max-height:none}
+  .hero2-copy{align-self:auto;max-width:none;padding:26px 0 6px}
 }
 .hero-tag{position:absolute;top:18px;left:18px;z-index:2;background:var(--red);color:#fff;
   writing-mode:vertical-rl;font-family:var(--serif);font-weight:900;font-size:20px;letter-spacing:.18em;
